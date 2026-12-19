@@ -65,4 +65,4 @@ Multiple instruments, order amendments, stop or iceberg orders, auctions, self-t
 
 ## Status
 
-Matching engine, tests and a repeatable local benchmark are implemented. GitHub Actions builds the Release configuration and runs the three CTest targets. This was built with AI assistance (Codex), and I am treating it as a worked example to study and extend, not as proof I can write a matching engine unaided. My own from-memory C++ practice is kept in a separate repo.
+Matching engine, tests and a repeatable local benchmark are implemented. GitHub Actions builds the Release configuration and runs the three CTest targets. This was built with AI assistance, and I am treating it as a worked example to study and extend, not as proof I can write a matching engine unaided. My own from-memory C++ practice is kept in a separate repo.
